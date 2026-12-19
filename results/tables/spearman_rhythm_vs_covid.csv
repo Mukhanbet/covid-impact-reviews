@@ -1,0 +1,13 @@
+feature,outcome,spearman_rho,p,p_fdr
+weekend_ratio,shock_depth_pct,0.7166,2.549e-38,3.058e-37
+weekend_ratio,recovery_level_SepDec2020,-0.6882,2.555e-34,1.533e-33
+share_hours_00_05,shock_depth_pct,0.4384,1.87e-12,3.74e-12
+share_hours_00_05,recovery_level_SepDec2020,-0.661,6.946e-31,2.778e-30
+share_hours_12_17,shock_depth_pct,-0.5644,3.639e-21,9.345e-21
+share_hours_12_17,recovery_level_SepDec2020,0.564,3.894e-21,9.345e-21
+hour_amplitude_ratio,shock_depth_pct,-0.0234,0.7215,0.7215
+hour_amplitude_ratio,recovery_level_SepDec2020,0.1623,0.01273,0.01388
+baseline_daily_cv,shock_depth_pct,0.3097,1.29e-06,1.935e-06
+baseline_daily_cv,recovery_level_SepDec2020,-0.3167,7.139e-07,1.224e-06
+log10_baseline_volume,shock_depth_pct,0.2016,0.001897,0.002276
+log10_baseline_volume,recovery_level_SepDec2020,-0.2895,6.428e-06,8.57e-06

@@ -1,0 +1,13 @@
+# Download raw data separately (see README)
+/data/original/
+
+# Local development
+.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+node_modules/
+.env
+~$*

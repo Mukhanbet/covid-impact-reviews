@@ -1,0 +1,8 @@
+id,hypothesis,test,effect,p_value
+H1,Aggregate review activity dropped at the onset of the pandemic response (ITS level change < 0),"Segmented regression, HAC SE",-74.0%,3.99e-08
+H2,Shock depth is heterogeneous / multimodal across series,Hartigan dip test,D=0.019,0.8803
+H3,Pre-pandemic rhythm clusters differ in shock depth,Kruskal-Wallis,H=25.9,3.53e-07
+H3b,Weekend ratio (baseline) correlates with shock depth,Spearman (FDR),rho=0.72,3.06e-37
+H4,Activity in Sep-Dec 2020 remained below baseline,Wilcoxon signed-rank (one-sided),median index=72.4,1.32e-33
+H5,Activity had already fallen before Google's review pause (16-19 Mar vs baseline),Wilcoxon signed-rank (one-sided),median ratio=0.389,1.32e-40
+C1,Trajectory clusters are associated with rhythm clusters,Chi-square (permutation p),V=0.36,2.00e-04

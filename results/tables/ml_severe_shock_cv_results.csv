@@ -1,0 +1,4 @@
+model,roc_auc_mean,roc_auc_sd,balanced_acc_mean,balanced_acc_sd,f1_mean,f1_sd
+Majority-class baseline,0.5,0.0,0.5,0.0,0.8395,0.0
+Logistic regression (L2),0.9252,0.0615,0.9051,0.0507,0.939,0.0304
+Random forest,0.9582,0.0398,0.9096,0.054,0.9483,0.0285

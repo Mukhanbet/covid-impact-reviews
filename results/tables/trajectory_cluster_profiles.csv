@@ -1,0 +1,3 @@
+traj_cluster,n_series,median_baseline_daily_reviews,median_prepause_ratio,median_shock_depth_pct,median_trough_date,share_recovered_90,median_recovery_level_SepDec2020,median_level_JanApr2021,median_weekend_ratio,median_peak_hour,median_share_hours_12_17
+1,139,2839.0,0.453,81.0,2020-04-06,0.935,85.2,98.4,1.02,19.0,0.257
+2,96,4617.0,0.331,93.9,2020-04-06,0.156,53.0,59.9,1.383,2.0,0.204

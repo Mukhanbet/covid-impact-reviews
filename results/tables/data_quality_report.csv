@@ -1,0 +1,34 @@
+check,value
+rows,3055000
+columns,"[""Unnamed: 0"", ""ds"", ""y"", ""unique_id""]"
+n_series,235
+id_min,0
+id_max,238
+missing_ids_in_range,"[11, 13, 21, 29]"
+missing_values,"{""Unnamed: 0"": 0, ""ds"": 0, ""y"": 0, ""unique_id"": 0}"
+duplicate_rows,0
+duplicate_id_timestamp,0
+rows_per_series_min,13000
+rows_per_series_max,13000
+start,2020-01-01 08:00:00
+end,2021-06-25 23:00:00
+all_steps_one_hour,True
+y_all_integer,True
+y_negative,0
+y_zero_share,0.005398690671031096
+y_min,0.0
+y_median,79.0
+y_mean,187.18361669394434
+y_max,19523.0
+index_column_contiguous,False
+truncation_last_reliable_timestamp,2021-04-11 23:00:00
+rows_excluded_truncation,423000
+share_excluded_truncation,0.13846153846153847
+outliers_flagged,31
+outlier_share,1.0147299509001637e-05
+series_with_outliers,17
+daily_rows,109510
+daily_first_date,2020-01-02
+daily_last_date,2021-04-11
+max_zero_run_hours,25
+series_with_zero_run_ge_12h,11
